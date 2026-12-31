@@ -36,6 +36,8 @@ function vendor(): Plugin {
 }
 
 export default defineConfig({
+  // Đường dẫn tương đối, để chạy được cả ở tên-bạn.github.io/ten-repo/
+  base: './',
   plugins: [react(), tailwindcss(), vendor()],
   worker: { format: 'es' },
   // Gói sẵn mọi thư viện ngay lúc khởi động, để trang không tự tải lại giữa lúc đang học

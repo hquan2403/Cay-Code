@@ -41,7 +41,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <div className="flex h-full flex-col">
       <header className="z-30 flex h-[52px] shrink-0 items-center gap-1 border-b border-line bg-panel px-3 md:px-5">
         <Link to={`/${course.id}`} aria-label="Trang chủ" className="mr-2.5 flex items-center gap-2.5 font-extrabold tracking-tight">
-          <img src="/icon.svg" alt="" width="28" height="28" className="shrink-0" />
+          <img src="./icon.svg" alt="" width="28" height="28" className="shrink-0" />
           <span className="hidden whitespace-nowrap text-[17px] sm:inline md:max-lg:hidden">Cày Code</span>
         </Link>
         <CourseMenu course={course} />
