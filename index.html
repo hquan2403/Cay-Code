@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>Cày Code</title>
+    <script>
+      try {
+        const s = JSON.parse(localStorage.getItem('cay-code') || '{}')
+        document.documentElement.dataset.theme = s.state?.theme || 'dark'
+        document.documentElement.dataset.skin = s.state?.skin || ''
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

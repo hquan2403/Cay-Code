@@ -1,0 +1,78 @@
+/* Chủ đề mua trong cửa hàng. Mỗi chủ đề có bản tối và bản sáng, đổi luôn màu code (--kw đến --attr). */
+:is([data-skin='skin-tra'], [data-skin='skin-mua'], [data-skin='skin-lang'], [data-skin='skin-tet'], [data-skin='skin-vo'])[data-theme='light'] {
+  --easy: #007263; --medium: #865400; --hard: #c2183a; --gem: #0c6592;
+}
+[data-skin='skin-tra'][data-theme='dark'] {
+  --bg: #121a16; --panel: #1b2621; --raise: #27352e; --line: #32433a; --ink: #eaf3ec; --mute: #9db3a5;
+  --brand: #f58fb0; --brand-ink: #3a0a1d; --land: #1f5a3f;
+  --kw: #f79ab8; --str: #b7d98a; --num: #f0cf7a; --type: #7fd6c2; --attr: #e0b8f0;
+}
+[data-skin='skin-tra'][data-theme='light'] {
+  --bg: #eaf2ea; --panel: #fbfefb; --raise: #d9e7da; --line: #c4d6c7; --ink: #14241b; --mute: #4b6154;
+  --brand: #c4336a; --brand-ink: #ffffff; --land: #3a7d57;
+  --kw: #b42a5c; --str: #35711b; --num: #825c00; --type: #0b6d62; --attr: #7b3fa0;
+}
+[data-skin='skin-mua'][data-theme='dark'] {
+  --bg: #10151f; --panel: #19202d; --raise: #242e3f; --line: #303c50; --ink: #e8eef8; --mute: #98a7bd;
+  --brand: #6fb6ff; --brand-ink: #05203c; --land: #1d4a63;
+  --kw: #7ab8ff; --str: #f2c98a; --num: #ff9d8a; --type: #7fe0d4; --attr: #c9b8ff;
+}
+[data-skin='skin-mua'][data-theme='light'] {
+  --bg: #e9eef5; --panel: #ffffff; --raise: #d9e2ee; --line: #c5d1e0; --ink: #131c2b; --mute: #4c5c73;
+  --brand: #1b66c9; --brand-ink: #ffffff; --land: #2f6f8a;
+  --kw: #1b5fc0; --str: #8f4c00; --num: #b83226; --type: #006f73; --attr: #6a45b8;
+}
+[data-skin='skin-lang'][data-theme='dark'] {
+  --bg: #181420; --panel: #231d2e; --raise: #30283f; --line: #3f3552; --ink: #f1ecf8; --mute: #ac9fc2;
+  --brand: #c79bff; --brand-ink: #27094d; --land: #46376f;
+  --kw: #d3a8ff; --str: #f7c77e; --num: #ff9db5; --type: #8fd0ff; --attr: #a8e0b0;
+}
+[data-skin='skin-lang'][data-theme='light'] {
+  --bg: #f1edf7; --panel: #ffffff; --raise: #e3dbef; --line: #d0c4e2; --ink: #22182f; --mute: #5c4f70;
+  --brand: #7a3fc4; --brand-ink: #ffffff; --land: #66569a;
+  --kw: #7434bd; --str: #835400; --num: #b8305e; --type: #1f66b0; --attr: #2c7340;
+}
+[data-skin='skin-tet'][data-theme='dark'] {
+  --bg: #1e0f10; --panel: #2c1718; --raise: #3e2223; --line: #523032; --ink: #fbeee4; --mute: #c7a59c;
+  --brand: #ffc93c; --brand-ink: #3b1d00;
+  --kw: #ffc93c; --str: #b9d98a; --num: #ffab8f; --type: #f3a6c8; --attr: #9fd8e8;
+}
+[data-skin='skin-tet'][data-theme='light'] {
+  --bg: #fbeee8; --panel: #fffaf6; --raise: #f5dcd2; --line: #e8c6ba; --ink: #35100f; --mute: #74453e;
+  --brand: #c8171f; --brand-ink: #ffffff;
+  --kw: #bf1620; --str: #2f7035; --num: #865700; --type: #a3336f; --attr: #1b6480;
+}
+
+/* Vở học trò: sáng là giấy kẻ ô mực xanh, tối là bảng đen phấn trắng */
+[data-skin='skin-vo'][data-theme='dark'] {
+  --bg: #16241f; --panel: #1f322b; --raise: #2b4339; --line: #3a5549; --ink: #f4f5ec; --mute: #a9bdb0;
+  --brand: #ffd76a; --brand-ink: #332600; --land: #2a5a48; --hard: #ff8296;
+  --kw: #ffd76a; --str: #a9e29b; --num: #ffab9d; --type: #8fd3f5; --attr: #f2b8dc;
+}
+[data-skin='skin-vo'][data-theme='light'] {
+  --bg: #f7f6ee; --panel: #fffffb; --raise: #e4e8ec; --line: #c6d1de; --ink: #1b2a5c; --mute: #505c80;
+  --brand: #cc242c; --brand-ink: #ffffff; --land: #3b6f8f;
+  --kw: #c3222b; --str: #1a7040; --num: #825500; --type: #2447b8; --attr: #7b3fa0;
+}
+[data-skin='skin-vo'] #page, .nen[data-skin='skin-vo'] {
+  background-image: linear-gradient(color-mix(in oklab, var(--line) 42%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in oklab, var(--line) 42%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px; background-attachment: local;
+}
+
+/* Máy tính cũ: tối là màn hình phốt pho xanh, sáng là vỏ máy màu kem */
+[data-skin='skin-may'][data-theme='dark'] {
+  --bg: #050a06; --panel: #0b140d; --raise: #14241a; --line: #234631; --ink: #b8ffc9; --mute: #6fb885;
+  --brand: #3dff7c; --brand-ink: #00210c; --land: #0d3b20;
+  --kw: #3dff7c; --str: #ffd866; --num: #ffa766; --type: #7ff0e0; --attr: #d8ff8a;
+}
+[data-skin='skin-may'][data-theme='light'] {
+  --bg: #d8d5cb; --panel: #f1efe8; --raise: #cdc9bc; --line: #aca799; --ink: #14140f; --mute: #48463c;
+  --brand: #0b3d91; --brand-ink: #ffffff; --land: #2f6b66;
+  --easy: #00665a; --medium: #744a00; --hard: #b01030; --ok: #0d602b; --gem: #0a5c84;
+  --kw: #0b3d91; --str: #8b1a1a; --num: #6b4e00; --type: #005f5f; --attr: #6b2f8f;
+}
+[data-skin='skin-may'] :is(.panel, .btn) { border-radius: 2px; }
+[data-skin='skin-may'][data-theme='dark'] body::after {
+  content: ''; position: fixed; inset: 0; z-index: 90; pointer-events: none;
+  background: repeating-linear-gradient(0deg, #00000030 0 1px, transparent 1px 3px);
+}

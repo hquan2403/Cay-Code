@@ -1,0 +1,20 @@
+/* Giao diện mặc định cho phần xem trước, để component chưa có CSS vẫn dễ nhìn. */
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; font: 16px/1.55 'Be Vietnam Pro', system-ui, sans-serif; color: #1f2328; background: #fff; }
+#root > div, #root { display: block; }
+h1, h2, h3 { line-height: 1.2; margin: 0 0 12px; }
+h1 { font-size: 28px; } h2 { font-size: 22px; } h3 { font-size: 18px; }
+p { margin: 0 0 12px; }
+ul, ol { padding-left: 22px; margin: 0 0 12px; } li { margin: 4px 0; }
+button { font: inherit; font-weight: 600; padding: 7px 14px; margin: 2px 6px 2px 0; border: 1px solid #cfd4da; border-radius: 8px; background: #f4f5f7; cursor: pointer; transition: transform .08s, background .15s; }
+button:hover:not(:disabled) { background: #e8eaee; } button:active:not(:disabled) { transform: scale(.96); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+input, select, textarea { font: inherit; padding: 7px 10px; border: 1px solid #cfd4da; border-radius: 8px; margin: 2px 6px 2px 0; }
+input[type='checkbox'] { width: 17px; height: 17px; vertical-align: -3px; }
+label { display: inline-block; margin: 2px 8px 6px 0; }
+.card { border: 1px solid #e1e4e8; border-radius: 12px; padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 2px #0001; }
+.active, .done { color: #0a7f4f; } .done { text-decoration: line-through; }
+.error, [role='alert'] { color: #c62839; }
+.dark { background: #1f2328; color: #f4f5f7; padding: 16px; border-radius: 12px; }
+nav a { margin-right: 12px; }
